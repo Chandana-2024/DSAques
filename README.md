@@ -99,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/Chandana-2024/DSAques/tree/main/0169-majority-element/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Chandana-2024/DSAques/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Chandana-2024/DSAques/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Chandana-2024/DSAques/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1021-remove-outermost-parentheses](https://github.com/Chandana-2024/DSAques/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Chandana-2024/DSAques/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Chandana-2024/DSAques/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Chandana-2024/DSAques/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
